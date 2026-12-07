@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Titanlar hujumi — Devorlar ortida nima bor?</title>
+    <link rel="stylesheet" href="css/site.css" />
+    <link rel="icon" href="assets/images/emblem.svg" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute">
+      <filter id="wear">
+        <feTurbulence baseFrequency=".24" numOctaves="3" result="n" />
+        <feColorMatrix
+          in="n"
+          type="matrix"
+          values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5 0 0 0 -1.25"
+        />
+        <feComposite in="SourceGraphic" operator="in" />
+      </filter>
+    </svg>
+    <div id="loading">
+      <img src="assets/images/emblem.svg" alt="Ozodlik qanotlari" /><b>0%</b>
+    </div>
+    <div id="progress"></div>
+    <header>
+      <a href="#bosh" aria-label="Bosh sahifa"
+        ><img src="assets/images/emblem.svg" alt="Ozodlik qanotlari"
+      /></a>
+      <nav></nav>
+      <button id="full" aria-label="To‘liq ekran">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15" />
+        </svg></button
+      ><button id="menu" aria-label="Menyu">☰</button>
+    </header>
+    <main>
+      <section id="bosh">
+        <div id="scene">
+          <img
+            src="assets/images/hero.webp"
+            alt="Devor ortidan ko‘tarilgan ulkan titan"
+            fetchpriority="high"
+          /><video muted playsinline loop preload="none" hidden></video>
+        </div>
+        <div class="mist"></div>
+        <div class="headline">
+          <div class="eyebrow">Ozodlik uchun kurash</div>
+          <h1 aria-label="Titanlar hujumi">
+            <span>TITANLAR</span> <span>HUJUMI</span>
+          </h1>
+          <p>Devorlar ortida nima bor?</p>
+          <button id="enter">
+            KIRISH
+            <svg viewBox="0 0 34 20">
+              <path d="M1 10H32L23 1M32 10L23 19" />
+            </svg>
+          </button>
+        </div>
+        <div class="slides">
+          <button aria-label="Oldingi manzara">‹</button><b>01</b
+          ><i></i>03<button aria-label="Keyingi manzara">›</button>
+        </div>
+        <a class="down" href="#dunyo" aria-label="Pastga siljiting"
+          ><svg viewBox="0 0 30 32">
+            <path d="M4 6L15 16L26 6M4 15L15 25L26 15" /></svg
+        ></a>
+      </section>
+      <section id="dunyo">
+        <article>
+          <h2>Dunyo</h2>
+          <p>
+            Insoniyat yuz yil davomida uch ulkan devor ichida yashadi. Devorlar
+            odamlarni titanlardan asradi, ammo tashqi dunyo ular uchun sir
+            bo‘lib qoldi.
+          </p>
+          <p>
+            <strong>Mariya</strong> — eng tashqi devor. Uning janubida
+            Shiganshina joylashgan.
+          </p>
+          <p>
+            <strong>Roza</strong> — Mariya qulagach, omon qolganlarga panoh
+            bergan ikkinchi devor.
+          </p>
+          <p>
+            <strong>Sina</strong> — qirol va zodagonlar yashaydigan markazni
+            o‘rab turadi.
+          </p>
+        </article>
+        <svg viewBox="0 0 400 400" class="map" aria-label="Uch devor xaritasi">
+          <circle cx="200" cy="200" r="188" />
+          <circle cx="200" cy="200" r="127" />
+          <circle cx="200" cy="200" r="65" />
+          <text x="200" y="52">MARIYA</text>
+          <text x="200" y="113">ROZA</text>
+          <text x="200" y="206">SINA</text>
+        </svg>
+      </section>
+      <section id="odamlar">
+        <h2>Bosh qahramonlar</h2>
+        <div class="track"></div>
+      </section>
+      <section id="titanlar">
+        <h2>To‘qqiz titan</h2>
+        <div class="grid"></div>
+      </section>
+      <section id="korpus">
+        <img
+          class="flight"
+          loading="lazy"
+          src="assets/images/flight.webp"
+          alt="Ulkan daraxtlar orasida parvoz qilayotgan Levi"
+        />
+        <div class="wind" aria-hidden="true"></div>
+        <article class="mission">
+          <div class="eyebrow">Devorlar ortida</div>
+          <h2>Razvedka korpusi</h2>
+          <p>
+            Razvedkachilar insoniyatga yo‘l ochish uchun devorlardan tashqariga
+            chiqadi. Ulkan daraxtlar orasida ularning eng katta ustunligi —
+            tezlik.
+          </p>
+          <div class="gear">
+            <strong>Uch o‘lchamli harakat moslamasi</strong>
+            <p>
+              Bu moslama razvedkachilarga balandlikni bir zumda o‘zgartirib,
+              daraxtlar va binolar orasida parvoz qilish imkonini beradi.
+            </p>
+          </div>
+        </article>
+      </section>
+      <section id="media">
+        <h2>Galereya</h2>
+        <div class="filters"></div>
+        <div class="photos"></div>
+        <h3>Treylerlar</h3>
+        <div class="videos"></div>
+      </section>
+      <section id="fasllar">
+        <h2>Fasllar</h2>
+        <div class="timeline"><i></i></div>
+      </section>
+    </main>
+    <footer>
+      <img
+        loading="lazy"
+        src="assets/images/emblem.svg"
+        alt="Ozodlik qanotlari"
+      />
+      <h3>Shinzou wo sasageyo!</h3>
+      <a href="https://x.com/anime_shingeki">X</a> ·
+      <a href="https://www.youtube.com/@ponycanyon">YouTube</a>
+      <p>
+        Bu muxlislar yaratgan notijorat sayt. Barcha huquqlar o‘z egalariga
+        tegishli — Hajime Isayama, Kodansha, WIT Studio va MAPPA.
+      </p>
+    </footer>
+    <canvas></canvas>
+    <aside>
+      <div id="controls" hidden>
+        <button id="play">Ijro etish</button
+        ><button id="mute">Ovozni o‘chirish</button
+        ><input
+          aria-label="Ovoz balandligi"
+          type="range"
+          min="0"
+          max="1"
+          step=".01"
+          value=".4"
+        />
+      </div>
+      <button id="sound" aria-label="Musiqa sozlamalari" aria-expanded="false">
+        <i></i><i></i><i></i><i></i><i></i>
+      </button>
+    </aside>
+    <dialog aria-label="Tasvirlar" data-lenis-prevent>
+      <button id="close" aria-label="Yopish">×</button>
+      <div id="screen"></div>
+      <button id="prev" aria-label="Oldingi">‹</button
+      ><button id="next" aria-label="Keyingi">›</button>
+    </dialog>
+    <div id="dot"></div>
+    <div id="ring"></div>
+    <script src="js/gsap.min.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <script src="js/lenis.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
